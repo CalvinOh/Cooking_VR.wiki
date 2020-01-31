@@ -29,6 +29,6 @@ Alexander Gallanis
 Maddy Smith
 
 
-## PR: 
+## Marketing And PR: 
 
 Charlie Philips
