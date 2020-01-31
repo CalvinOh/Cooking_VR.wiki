@@ -8,7 +8,7 @@ The goal we've determined for March 6th is feature complete. For us, this involv
 * The Character Model Completed
 * Ordering System Completed
 * Textures & Food Completed
-* The Character's Script Completed
+* The Character's Voice Line Script Completed
 * In-Game Menus and UI functional
 * Cooking Features Completed
 
