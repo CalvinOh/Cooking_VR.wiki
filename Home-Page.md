@@ -1,10 +1,10 @@
-Welcome to the Cooking_VR wiki! 
+# Welcome to the Cooking_VR wiki! 
 
 We at Super Cool Dudes LLC are working on developing a new game in which you, the player, cook dishes for a Gordon Ramsay-like character. 
 
 In this wiki, you will find our development process, manifesto, meeting notes, and milestones.
 
-Programming:
+## Programming:
 
 Calvin Oh
 
@@ -13,14 +13,14 @@ Pedro A. Tresgallo
 Keegan Jennings
 
 
-Design:
+## Design:
 
 Zoey Reyes
 
 Jiening Tao
 
 
-Art:
+## Art:
 
 Victoria Zeilenga
 
@@ -29,6 +29,6 @@ Alexander Gallanis
 Maddy Smith
 
 
-PR: 
+## PR: 
 
 Charlie Philips
