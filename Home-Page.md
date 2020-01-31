@@ -12,14 +12,23 @@ Pedro A. Tresgallo
 
 Keegan Jennings
 
+
 Design:
+
 Zoey Reyes
+
 Jiening Tao
 
+
 Art:
+
 Victoria Zeilenga
+
 Alexander Gallanis
+
 Maddy Smith
 
+
 PR: 
+
 Charlie Philips
