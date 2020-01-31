@@ -5,8 +5,11 @@ We at Super Cool Dudes LLC are working on developing a new game in which you, th
 In this wiki, you will find our development process, manifesto, meeting notes, and milestones.
 
 Programming:
+
 Calvin Oh
+
 Pedro A. Tresgallo
+
 Keegan Jennings
 
 Design:
