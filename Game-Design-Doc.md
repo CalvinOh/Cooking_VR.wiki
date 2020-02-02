@@ -1,17 +1,20 @@
 # Welcome to the Game Design Doc
-This Doc contains the overall references and summaries of the Setting, Characters, Gameplay Loop, Art, the Food, and Sound.
+This Doc contains the overall references and summaries of the Setting, Characters, Gameplay Loop, Art, and Sound.
 
 ## Setting: 'Hell Yeah'
-Hell Yeah is a brand new burger joint. Noted for its excellent food, as well as accurate and fast service. The main area for our game is the kitchen with a small view into the hallways of the restaurant. While the restaurant is well rated, it isn't the fanciest restaurant. With the grand opening only days away, a true test of skill will prove the restaurant is ready for anything.
+Hell Yeah is a brand new burger joint. Noted for its excellent food, as well as accurate and fast service. The main area for our game is the kitchen with a small view into the hallways of the restaurant. While the restaurant is well rated, it isn't the fanciest restaurant. With the grand opening only days away, a real test of skill will prove the restaurant is ready for anything.
 ## Characters:
 ### The Player
-Owner of 'Hell Yeah'. Recently graduating from culinary school, the Player is hoping for a smashing success of an opening. This character is supposed to be somewhat of a blank slate so that the IRL player can inhabit them with no issues.
+Owner of 'Hell Yeah.' Recently graduating from culinary school, the player is hoping for a smashing success of an opening. This character is supposed to be somewhat of a blank slate so that the IRL player can inhabit them with no issues.
 ### Gianna Remy
 Gianna is The Players mentor and administering a test of skill so that the player can get ready for the grand opening. She is sarcastic and easily frustrated but does care about the player's success. Intending on the character to be British to play on the parody of Gordon Ramsay.
 ## Gameplay Loop
-
+### Step 1: The Order
+When the first order of the level arrives, it arrives on the Order Wheel. On the order, it lists the requested ingredients for the meal. For the first dish, we are focusing on a burger that can have many different toppings.
+### Step 2: Making the Dish
+Making and combining the different ingredients of the burger is the core of the entertainment and gameplay. Burgers need to be grilled to perfection, bread needs to be properly layered, vegetables need to be sliced, and condiments placed. With the stacking system, all these ingredients can be combined into one final dish.
+### Step 3: Presentation and Grading
+Once the dish is completed, the player will place it and the original order ticket on a tray and present it to Gianna for grading. She will test it for correctness and timeliness, then provide the final grade for the dish. 
 ## Art
-
-## The Food
-
+The art style we are aiming for is inspired by a more cartoony 3D Style akin to Pokemon Sword and Shield. 
 ## Sound
