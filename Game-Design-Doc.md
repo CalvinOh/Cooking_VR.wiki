@@ -8,7 +8,7 @@ Hell Yeah is a brand new burger joint. Noted for its excellent food, as well as 
 Owner of 'Hell Yeah.' Recently graduating from culinary school, the player is hoping for a smashing success of an opening. This character is supposed to be somewhat of a blank slate so that the IRL player can inhabit them with no issues.
 ### Gianna Remy
 Gianna is The Players mentor and administering a test of skill so that the player can get ready for the grand opening. She is sarcastic and easily frustrated but does care about the player's success. Intending on the character to be British to play on the parody of Gordon Ramsay.
-![](https://imgur.com/jJxpBCK)
+![](https://i.imgur.com/jJxpBCK.png)
 ## Gameplay Loop
 ### Step 1: The Order
 When the first order of the level arrives, it arrives on the Order Wheel. On the order, it lists the requested ingredients for the meal. For the first dish, we are focusing on a burger that can have many different toppings.
@@ -17,5 +17,9 @@ Making and combining the different ingredients of the burger is the core of the 
 ### Step 3: Presentation and Grading
 Once the dish is completed, the player will place it and the original order ticket on a tray and present it to Gianna for grading. She will test it for correctness and timeliness, then provide the final grade for the dish. 
 ## Art
-The art style we are aiming for is inspired by a more cartoony 3D Style akin to Pokemon Sword and Shield. 
+The art style we are aiming for is inspired by a more cartoony 3D Style akin to Pokemon Sword and Shield.
+![](https://i.imgur.com/sA9sfIG.png)
+![](https://i.imgur.com/hLULZff.png)
+![](https://i.imgur.com/SxSbSPF.png)
+![](https://i.imgur.com/s5py9s6.png)
 ## Sound
