@@ -23,7 +23,7 @@ The art style we are aiming for is inspired by a more cartoony 3D Style akin to 
 ![](https://i.imgur.com/SxSbSPF.png)
 ![](https://i.imgur.com/s5py9s6.png)
 ## Sound
-The soundscape of a kitchen is very intricate and requires many sounds. We want the sound effects to reflect this but maintain a slight exaggeration that makes the sounds slightly more cartoonish than real life. As the essential experience of our game is to induce some amount of fun stress, it still needs some relief for the player; our goal is for this to be reflected in the music. 
+The soundscape of a kitchen is very intricate and requires many sounds. We want the sound effects to reflect this but maintain a slight exaggeration that makes the sounds slightly more cartoonish than real life. As the essential experience of our game is to induce some amount of fun stress, the music should remain energetic and help keep the player on track as the level progresses. 
 Music inspirations for the team are: 
 
 [Breath of The Wild Cooking Theme](https://www.youtube.com/watch?v=QYUHkNH3ygM)
