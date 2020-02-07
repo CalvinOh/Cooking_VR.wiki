@@ -1,6 +1,6 @@
 # Welcome to the Cooking_VR wiki! 
 
-We at Super Cool Dudes LLC are working on developing a new game in which you, the player, cook dishes for a Gordon Ramsay-like character. 
+We at Super Cool Dudes LLC are working on developing a new game in which you, the player, cook dishes for a Gordon Ramsay-like character, named Gianna Remy. 
 
 In this wiki, you will find our development process, manifesto, meeting notes, and milestones.
 
