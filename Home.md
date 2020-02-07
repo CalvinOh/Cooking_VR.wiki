@@ -29,6 +29,14 @@ Alexander Gallanis
 Maddy Smith
 
 
+## Sound
+Cole Krueger
+
+
 ## Marketing And PR: 
 
 Charlie Philips
+
+## QA
+
+Connor Perfect
