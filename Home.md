@@ -32,6 +32,8 @@ Maddy Smith
 ## Sound
 Cole Krueger
 
+Dylan Love
+
 
 ## Marketing And PR: 
 
