@@ -29,7 +29,7 @@ Alexander Gallanis
 Maddy Smith
 
 
-## Sound
+## Sound:
 Cole Krueger
 
 Dylan Love
@@ -39,6 +39,11 @@ Dylan Love
 
 Charlie Philips
 
-## QA
+## QA:
 
 Connor Perfect
+
+
+## Voice Acting:
+
+Mia Johnson
