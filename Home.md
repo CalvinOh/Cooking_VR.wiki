@@ -47,3 +47,10 @@ Connor Perfect
 ## Voice Acting:
 
 Mia Johnson
+
+
+## Additional Help from:
+
+James Post
+
+José Prado
