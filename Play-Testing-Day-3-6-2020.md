@@ -2,7 +2,7 @@
 
 ## Maddy
 * Player is do not destroy on load, delete one when the new scene starts
-* Maybe lower size of ingredients(burger and buns are the biggest issue
+* Maybe lower size of ingredients(burger and buns are the biggest issue)
 * Objects phasing through colliders
 * Swinging momentum of doors
 * Toast the buns?
