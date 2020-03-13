@@ -1,4 +1,4 @@
-Content Complete means our objective is to have the game in a fully playable state, including all core content and secondary features playable, features will possible be expanded upon in the future such as more levels, more events etc.
+Content Complete means our objective is to have the game in a fully playable state, including all core content and secondary features playable, and some features will possibly be expanded upon in the future such as more levels, more events etc.
 
 This Includes:
 * Core Dialogue Implementation (i.e. Grading, tutorial, and some contextual dialogue based on performance).
