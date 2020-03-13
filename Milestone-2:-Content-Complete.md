@@ -1,4 +1,4 @@
-Content Complete means our objective is to have the game in a fully playable state, including all core content and secondary features playable.
+Content Complete means our objective is to have the game in a fully playable state, including all core content and secondary features playable, features will possible be expanded upon in the future such as more levels, more events etc.
 
 This Includes:
 * Core Dialogue Implementation (i.e. Grading, tutorial, and some contextual dialogue based on performance).
@@ -7,5 +7,8 @@ This Includes:
 * Finer Tuning on Shader
 * Additional Props
 * UI Icons and In Level Menu
-* Fire and Extinguisher Random Event
+* Fire and Extinguisher Random Event(test for other random events)
 * Basic Music Implementation
+* Continued debugging of current issues(stacking, friction, collision, "do not destroy on load" issues, etc)
+* Archived order displayed to give player feedback
+* some silly side stuff for more entertainment(ideas include: Shrink ray, pickle sauce)
